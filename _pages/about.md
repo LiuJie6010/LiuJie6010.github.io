@@ -14,7 +14,7 @@ I am a Postdoctoral Fellow in the [Department of Industrial Engineering and Deci
 
 I received my Ph.D. in Data Science from the School of Data Science at The Chinese University of Hong Kong, Shenzhen (CUHK(SZ)). I was fortunate to be supervised by Prof. Zizhuo Wang and Prof. Hailun Zhang, and I am deeply grateful for their guidance and support.
 
-My research uses stochastic models and game theory to study decisions under uncertainty and competition. I focus on pricing and revenue management, information disclosure in dynamic markets, and the allocation of limited resources, with applications to matching markets, transportation, and electric vehicle charging.
+I use stochastic models and game theory to study pricing, information disclosure, and resource allocation under uncertainty and competition. I look for simple mathematical principles that explain how complex markets work and guide decisions within them.
 
 <div class="academic-actions">
   <a class="btn btn--primary" href="/research/">Explore my research</a>
@@ -27,7 +27,7 @@ My research uses stochastic models and game theory to study decisions under unce
   <div class="interest-card"><h3>Pricing &amp; Revenue Management</h3><p>Dynamic pricing, inventory pooling, and selling mechanisms under uncertain demand.</p></div>
   <div class="interest-card"><h3>Stochastic Models</h3><p>Matching decisions, charging schedules, and fair resource allocation in dynamic systems.</p></div>
   <div class="interest-card"><h3>Game Theory</h3><p>Information disclosure, price competition, and firms' responses to environmental regulation.</p></div>
-  <div class="interest-card"><h3>Data-Driven Decision-Making</h3><p>Combining operational models, algorithms, and data to improve complex systems.</p></div>
+  <div class="interest-card"><h3>Data-Driven Decision-Making</h3><p>How AI and causal inference can help firms decide when to change a price or reallocate capacity.</p></div>
 </div>
 
 ## Publications and Preprints
@@ -42,7 +42,7 @@ With Hailun Zhang and Jiheng Zhang. Working Paper.
 
 ### When to Match: A Cost-Balancing Principle for Dynamic Markets
 
-With Hailun Zhang and Jiheng Zhang. Under review at *Manufacturing & Service Operations Management*. [Preprint](https://arxiv.org/pdf/2601.21858)
+With Hailun Zhang and Jiheng Zhang. **Major revision** at *Manufacturing & Service Operations Management*. [Preprint](https://arxiv.org/pdf/2601.21858)
 
 ### Opaque Selling on a Bipartite Graph: Structural Conditions for Inventory Pooling
 

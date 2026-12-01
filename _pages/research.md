@@ -5,7 +5,7 @@ permalink: /research/
 author_profile: true
 ---
 
-I use stochastic models and game theory to study how firms make decisions under uncertain demand, limited capacity, and competition. My work connects pricing and revenue management with information disclosure, dynamic matching, and fair resource allocation.
+I use stochastic models and game theory to study how firms make decisions under uncertain demand, limited capacity, and competition. I am especially drawn to problems where a simple mathematical rule explains a complex decision, such as when to match or when to wait.
 
 ## Research themes
 
@@ -23,7 +23,7 @@ I use game-theoretic models to understand how information and incentives shape f
 
 ### Data-driven decision-making
 
-I am interested in connecting analytical models with observed system states and operational data to support decisions in transportation and logistics. My applied work includes airline revenue management and integrated port scheduling, combining modeling, numerical analysis, and algorithm development.
+I am interested in combining AI and causal inference with operational models to understand how a change in price or capacity would affect outcomes. My applied work includes airline revenue management and integrated port scheduling.
 
 ## Applied research
 
