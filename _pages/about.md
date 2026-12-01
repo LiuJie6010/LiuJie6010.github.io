@@ -8,13 +8,13 @@ redirect_from:
   - /about.html
 ---
 
-<p class="academic-kicker">Stochastic Models · Game Theory · Revenue Management · Data-Driven Decisions</p>
+<p class="academic-kicker">Stochastic Models · Game Theory · Revenue Management · Fairness · AI for OM</p>
 
 I am a Postdoctoral Fellow in the [Department of Industrial Engineering and Decision Analytics](https://ieda.ust.hk/) at the Hong Kong University of Science and Technology (HKUST), supervised by Prof. Jiheng Zhang.
 
 I received my Ph.D. in Data Science from the School of Data Science at The Chinese University of Hong Kong, Shenzhen (CUHK(SZ)). I was fortunate to be supervised by Prof. Zizhuo Wang and Prof. Hailun Zhang, and I am deeply grateful for their guidance and support.
 
-I use stochastic models and game theory to study pricing, information disclosure, and resource allocation under uncertainty and competition. I look for simple mathematical principles that explain how complex markets work and guide decisions within them.
+I use stochastic models and game theory to study pricing, information disclosure, and fairness in resource allocation under uncertainty and competition. I enjoy finding simple mathematical principles that explain how complex models work.
 
 <div class="academic-actions">
   <a class="btn btn--primary" href="/research/">Explore my research</a>
@@ -25,9 +25,9 @@ I use stochastic models and game theory to study pricing, information disclosure
 
 <div class="interest-grid">
   <div class="interest-card"><h3>Pricing &amp; Revenue Management</h3><p>Dynamic pricing, inventory pooling, and selling mechanisms under uncertain demand.</p></div>
-  <div class="interest-card"><h3>Stochastic Models</h3><p>Matching decisions, charging schedules, and fair resource allocation in dynamic systems.</p></div>
+  <div class="interest-card"><h3>Stochastic Models</h3><p>Measure-valued processes, dynamic matching, and fairness in resource allocation.</p></div>
   <div class="interest-card"><h3>Game Theory</h3><p>Information disclosure, price competition, and firms' responses to environmental regulation.</p></div>
-  <div class="interest-card"><h3>Data-Driven Decision-Making</h3><p>How AI and causal inference can help firms decide when to change a price or reallocate capacity.</p></div>
+  <div class="interest-card"><h3>AI for OM</h3><p>Data-driven decision making in operations management, with a focus on pricing and scheduling.</p></div>
 </div>
 
 ## Publications and Preprints

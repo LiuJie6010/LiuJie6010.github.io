@@ -5,7 +5,7 @@ permalink: /research/
 author_profile: true
 ---
 
-I use stochastic models and game theory to study how firms make decisions under uncertain demand, limited capacity, and competition. I am especially drawn to problems where a simple mathematical rule explains a complex decision, such as when to match or when to wait.
+I use stochastic models and game theory to study how firms make decisions under uncertain demand, limited capacity, and competition. I enjoy finding simple mathematical principles that explain how complex models work.
 
 ## Research themes
 
@@ -15,15 +15,15 @@ I study how firms price and allocate limited inventory over time. My work on opa
 
 ### Dynamic markets and stochastic models
 
-I develop policies for systems in which demand arrives over time and capacity is limited. In dynamic matching markets, I study how a cost-balancing principle can guide when to match. My current work on electric vehicle charging examines scheduling and fair service allocation when vehicles differ in their charging needs and departure times.
+I use measure-valued processes to model how the composition of a system changes over time. In dynamic markets, I study how a cost-balancing principle guides when to match and when to wait. My work on electric vehicle charging examines fairness in how charging capacity is shared among vehicles with different energy needs and departure times.
 
 ### Game theory and strategic operations
 
 I use game-theoretic models to understand how information and incentives shape firms' decisions. One line of work examines how inventory transparency affects pricing and competition over time. Another studies how different forms of carbon regulation influence firms' incentives to invest in green technology.
 
-### Data-driven decision-making
+### AI for OM
 
-I am interested in combining AI and causal inference with operational models to understand how a change in price or capacity would affect outcomes. My applied work includes airline revenue management and integrated port scheduling.
+I am interested in how AI can support data-driven decision making in operations management, particularly in pricing and scheduling.
 
 ## Applied research
 

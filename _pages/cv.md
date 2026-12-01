@@ -32,8 +32,9 @@ redirect_from:
 
 - Game theory
 - Pricing and revenue management
-- Stochastic models
-- Data-driven decision-making
+- Stochastic models and measure-valued processes
+- Fairness in resource allocation
+- AI for OM and data-driven decision making
 
 ## Publications and preprints
 
