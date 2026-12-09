@@ -5,6 +5,7 @@ permalink: /cv/
 author_profile: true
 redirect_from:
   - /resume
+  - /education/
 ---
 
 {% include base_path %}
@@ -21,7 +22,8 @@ redirect_from:
 
 ## Education
 
-- **Ph.D. in Data Science**, School of Data Science, CUHK(SZ), 2021–2025<br>
+- **Ph.D.**, School of Data Science, The Chinese University of Hong Kong, Shenzhen, 2021–2025<br>
+  Research field: Operations Research<br>
   Presidential Fellowship<br>
   Dissertation: *Online Decision Making in Revenue Management: Theory and Applications*<br>
   Supervisors: Prof. Zizhuo Wang and Prof. Hailun Zhang

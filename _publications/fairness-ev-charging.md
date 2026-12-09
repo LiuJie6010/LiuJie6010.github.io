@@ -2,7 +2,7 @@
 title: "Proportional Fairness at Departure: Asymptotically Optimal Electric Vehicle Charging"
 collection: publications
 category: working
-order: 4
+order: 5
 permalink: /publication/fairness-ev-charging
 venue: "Working Paper"
 title_link: false

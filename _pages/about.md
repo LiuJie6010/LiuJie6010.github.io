@@ -32,21 +32,25 @@ I use stochastic models and game theory to study pricing, information disclosure
 
 ## Publications and Preprints
 
+### When to Match: A Cost-Balancing Principle for Dynamic Markets
+
+With Hailun Zhang and Jiheng Zhang. **Major revision** at *Manufacturing & Service Operations Management*. [Preprint](https://arxiv.org/pdf/2601.21858)
+
+### Unlocking Inventory Efficiency: The Benefits of Opaque Selling
+
+With Hailun Zhang, Zhenghua Long, and Jiheng Zhang. Working Paper. [Preprint](https://doi.org/10.2139/ssrn.4817131)
+
 ### Inventory Disclosure in Dynamic Price Competition
 
-With Xingyu Fu, Zizhuo Wang, and Ying-Ju Chen. Working Paper.
+With Xingyu Fu, Zizhuo Wang, and Ying-Ju Chen. Under review at *Management Science*.
 
 ### Proportional Fairness at Departure: Asymptotically Optimal Electric Vehicle Charging
 
 With Hailun Zhang and Jiheng Zhang. Working Paper.
 
-### When to Match: A Cost-Balancing Principle for Dynamic Markets
+### Rethinking Classical Scheduling in Electric Vehicle Charging: Implicit Fairness and Information Value
 
-With Hailun Zhang and Jiheng Zhang. **Major revision** at *Manufacturing & Service Operations Management*. [Preprint](https://arxiv.org/pdf/2601.21858)
-
-### Opaque Selling on a Bipartite Graph: Structural Conditions for Inventory Pooling
-
-With Hailun Zhang, Zhenghua Long, and Jiheng Zhang. Under review at *Manufacturing & Service Operations Management*. [Preprint](https://doi.org/10.2139/ssrn.4817131)
+With J. Liang, Hailun Zhang, and Jiheng Zhang. Working Paper.
 
 ### The Interplay between Carbon Regulations and Green Technology Innovation: A Comparative Analysis
 

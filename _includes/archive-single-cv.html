@@ -42,6 +42,8 @@
       <p class="archive__item-excerpt" itemprop="description">{{ post.citation }}</p>
     {% elsif post.authors %}
       <p class="archive__item-excerpt" itemprop="description">{{ post.authors }}. {{ post.venue }}.</p>
+    {% elsif post.collection == 'teaching' %}
+      <p class="archive__item-excerpt">{{ post.content | strip_html | strip }}</p>
     {% endif %}
     </li>
  </article>
