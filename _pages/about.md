@@ -50,7 +50,7 @@ With Hailun Zhang and Jiheng Zhang. Working Paper.
 
 ### Rethinking Classical Scheduling in Electric Vehicle Charging: Implicit Fairness and Information Value
 
-With J. Liang, Hailun Zhang, and Jiheng Zhang. Working Paper.
+With Jing Liang, Hailun Zhang, and Jiheng Zhang. Working Paper.
 
 ### The Interplay between Carbon Regulations and Green Technology Innovation: A Comparative Analysis
 

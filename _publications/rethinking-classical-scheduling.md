@@ -6,8 +6,8 @@ order: 6
 permalink: /publication/rethinking-classical-scheduling
 venue: "Working Paper"
 title_link: false
-authors: "Jie Liu, J. Liang, Hailun Zhang, and Jiheng Zhang"
+authors: "Jie Liu, Jing Liang, Hailun Zhang, and Jiheng Zhang"
 show_excerpt: false
 ---
 
-Joint work with J. Liang, Hailun Zhang, and Jiheng Zhang. Working Paper.
+Joint work with Jing Liang, Hailun Zhang, and Jiheng Zhang. Working Paper.
