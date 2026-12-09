@@ -68,9 +68,9 @@ redirect_from:
 
 ## Teaching experience
 
-<ul class="cv-list">
-{% for post in site.teaching reversed %}
-  {% include archive-single-cv.html %}
+<ul>
+{% for course in site.teaching reversed %}
+  <li>{{ course.title | escape }}</li>
 {% endfor %}
 </ul>
 

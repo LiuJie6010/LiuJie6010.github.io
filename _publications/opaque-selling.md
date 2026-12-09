@@ -1,5 +1,5 @@
 ---
-title: "Unlocking Inventory Efficiency: The Benefits of Opaque Selling"
+title: "Opaque Selling on a Bipartite Graph: Structural Conditions for Inventory Pooling"
 collection: publications
 category: working
 order: 3
