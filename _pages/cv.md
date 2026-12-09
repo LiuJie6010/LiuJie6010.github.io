@@ -1,9 +1,10 @@
 ---
 layout: archive
 title: "Curriculum Vitae"
-permalink: /cv/
+permalink: /curriculum-vitae/
 author_profile: true
 redirect_from:
+  - /cv/
   - /resume
   - /education/
 ---
@@ -20,7 +21,7 @@ redirect_from:
   Supervisor: Prof. Jiheng Zhang
 - **Research Assistant**, Department of Industrial Engineering and Decision Analytics, HKUST, July 2022–January 2023
 
-## Education
+## Degrees
 
 - **Ph.D.**, School of Data Science, The Chinese University of Hong Kong, Shenzhen, 2021–2025<br>
   Research field: Operations Research<br>
