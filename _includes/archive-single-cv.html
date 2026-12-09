@@ -38,7 +38,16 @@
     {% if post.read_time %}
       <p class="page__meta"><i class="fa fa-clock" aria-hidden="true"></i> {% include read-time.html %}</p>
     {% endif %}
-    {% if post.citation %}
+    {% if post.collection == 'publications' %}
+      <p class="archive__item-excerpt" itemprop="description">
+        {{ post.authors }}. {% if post.year %}({{ post.year }}).{% endif %}
+        {% if post.category == 'manuscripts' %}
+          <i>{{ post.venue }}</i>{% if post.journal_details %}, {{ post.journal_details }}{% endif %}.
+        {% else %}
+          {{ post.venue }}.
+        {% endif %}
+      </p>
+    {% elsif post.citation %}
       <p class="archive__item-excerpt" itemprop="description">{{ post.citation }}</p>
     {% elsif post.authors %}
       <p class="archive__item-excerpt" itemprop="description">{{ post.authors }}. {{ post.venue }}.</p>

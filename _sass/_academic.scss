@@ -95,6 +95,44 @@ body { letter-spacing: 0.005em; }
 .section-link { margin-top: 1.5rem !important; font-weight: 600; }
 .archive__item { margin-bottom: 1.8rem; }
 .archive__item-title { line-height: 1.35; }
+
+.publication-abstract {
+  margin: 0 0 1em;
+  font-size: 0.95rem;
+  line-height: 1.55;
+
+  summary {
+    display: flex;
+    align-items: center;
+    gap: 0.55em;
+    min-height: 2em;
+    cursor: pointer;
+    list-style: none;
+  }
+
+  summary::-webkit-details-marker { display: none; }
+
+  summary::after {
+    content: "";
+    flex: none;
+    margin: 0 0.25em 0.2em auto;
+    width: 0.5em;
+    height: 0.5em;
+    border: solid currentColor;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+  }
+
+  &[open] summary::after { transform: rotate(225deg); }
+  &[open] .publication-abstract__preview { display: none; }
+  p { margin: 0.5em 0; }
+}
+
+.publication-abstract__preview {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
 .author__avatar img {
   aspect-ratio: 1;
   object-fit: cover;
