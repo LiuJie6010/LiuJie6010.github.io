@@ -42,7 +42,7 @@ With Hailun Zhang, Zhenghua Long, and Jiheng Zhang. Working Paper. [Preprint](ht
 
 ### Inventory Disclosure in Dynamic Price Competition
 
-With Xingyu Fu, Zizhuo Wang, and Ying-Ju Chen. Under review at *Management Science*.
+With Xingyu Fu, Zizhuo Wang, and Ying-Ju Chen. Under review at *Management Science*. [Preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7798818)
 
 ### Proportional Fairness at Departure: Asymptotically Optimal Electric Vehicle Charging
 
