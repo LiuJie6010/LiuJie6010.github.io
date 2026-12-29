@@ -18,7 +18,7 @@ body { letter-spacing: 0.005em; }
   background: var(--academic-blue);
 }
 
-.page__title, .archive__item-title, .author__name { color: var(--academic-navy); }
+.page__title, .archive__item-title { color: var(--academic-navy); }
 
 .page__content h2 {
   margin-top: 2.2rem;
@@ -128,7 +128,7 @@ body { letter-spacing: 0.005em; }
 }
 
 @media (max-width: 924px) {
-  // The compact author profile already displays the name above the bio.
+  // The masthead already displays the name on small screens.
   .wide-home .page__title {
     position: absolute;
     clip-path: inset(50%);
@@ -138,8 +138,14 @@ body { letter-spacing: 0.005em; }
   }
 
   .wide-home .author__avatar { width: 3.5rem; }
-  .wide-home .author__name { margin-bottom: 0.3rem; font-size: 1.25rem; }
-  .wide-home .author__urls-wrapper button { color: var(--academic-blue) !important; }
+  .author__urls-wrapper button {
+    color: var(--academic-blue) !important;
+
+    &:hover, &.open {
+      color: #fff !important;
+      background-color: var(--academic-blue);
+    }
+  }
 }
 
 @media (min-width: 640px) and (max-width: 1099px) {
@@ -264,7 +270,6 @@ body { letter-spacing: 0.005em; }
   background: #eef2f4;
   border-color: rgba(21, 50, 74, 0.16);
 }
-.author__bio { color: #425466; }
 
 *:focus-visible {
   outline: 3px solid rgba(31, 102, 133, 0.45);
