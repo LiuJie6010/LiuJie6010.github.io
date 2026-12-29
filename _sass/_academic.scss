@@ -153,8 +153,8 @@ body { letter-spacing: 0.005em; }
   .wide-home .masthead__inner-wrap { max-width: $x-large; }
 
   .home-overview {
-    grid-template-columns: minmax(0, 1fr) 30%;
-    column-gap: 5%;
+    grid-template-columns: minmax(0, 1fr) 18rem;
+    column-gap: 4%;
     grid-template-rows: auto 1fr;
   }
 

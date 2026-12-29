@@ -11,9 +11,7 @@ redirect_from:
 <div class="home-overview" markdown="1">
 <div class="home-bio" markdown="1">
 
-I’m a Postdoctoral Fellow in the [Department of Industrial Engineering and Decision Analytics](https://ieda.ust.hk/) at the Hong Kong University of Science and Technology (HKUST), where I work with [Prof. Jiheng Zhang](https://ieda.ust.hk/eng/faculty-staff.php?catid=0&id=16&sid=15).
-
-I received my Ph.D. in Data Science from the [School of Data Science](https://sds.cuhk.edu.cn/en) at The Chinese University of Hong Kong, Shenzhen (CUHK-Shenzhen), under the supervision of [Prof. Zizhuo Wang](https://mypage.cuhk.edu.cn/academics/wangzizhuo/) and [Prof. Hailun Zhang](https://sites.google.com/view/hailunzhang/home). I’m deeply grateful to all three mentors for their guidance and support.
+I’m currently a Postdoctoral Fellow in the [Department of Industrial Engineering and Decision Analytics](https://ieda.ust.hk/) at the Hong Kong University of Science and Technology (HKUST), where I work with [Prof. Jiheng Zhang](https://ieda.ust.hk/eng/faculty-staff.php?catid=0&id=16&sid=15). Before that, I received my Ph.D. in Data Science from the [School of Data Science](https://sds.cuhk.edu.cn/en) at The Chinese University of Hong Kong, Shenzhen (CUHK-Shenzhen), under the supervision of [Prof. Zizhuo Wang](https://mypage.cuhk.edu.cn/academics/wangzizhuo/) and [Prof. Hailun Zhang](https://sites.google.com/view/hailunzhang/home). I’m deeply grateful to all three mentors for their guidance and support.
 
 I use stochastic models and game theory to study pricing, information disclosure, and fairness in resource allocation under uncertainty and competition. I enjoy finding simple mathematical principles that explain how complex models work.
 
@@ -49,7 +47,7 @@ I use stochastic models and game theory to study pricing, information disclosure
         <strong>B.S. in Mathematics and Applied Mathematics</strong>
         CUHK-Shenzhen
         <span class="timeline-honor">First Class Degree</span>
-        <span class="timeline-honor">First Class Academic Scholarship (top 1%)</span>
+        <span class="timeline-honor">First Class Academic Scholarship&nbsp;(top&nbsp;1%)</span>
       </li>
     </ol>
   </section>
