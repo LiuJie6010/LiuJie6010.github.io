@@ -46,7 +46,7 @@ With Xingyu Fu, Zizhuo Wang, and Ying-Ju Chen. Under review at *Management Scien
 
 ### Proportional Fairness at Departure: Asymptotically Optimal Electric Vehicle Charging
 
-With Hailun Zhang and Jiheng Zhang. Working Paper.
+With Hailun Zhang and Jiheng Zhang. Working Paper. [Preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7876258)
 
 ### Rethinking Classical Scheduling in Electric Vehicle Charging: Implicit Fairness and Information Value
 
