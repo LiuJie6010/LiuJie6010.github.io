@@ -13,7 +13,7 @@ redirect_from:
 
 I’m currently a Postdoctoral Fellow in the [Department of Industrial Engineering and Decision Analytics](https://ieda.ust.hk/) at the Hong Kong University of Science and Technology (HKUST), where I work with [Prof. Jiheng Zhang](https://ieda.ust.hk/eng/faculty-staff.php?catid=0&id=16&sid=15). Before that, I received my Ph.D. in Data Science from the [School of Data Science](https://sds.cuhk.edu.cn/en) at The Chinese University of Hong Kong, Shenzhen (CUHK-Shenzhen), under the supervision of [Prof. Zizhuo Wang](https://mypage.cuhk.edu.cn/academics/wangzizhuo/) and [Prof. Hailun Zhang](https://sites.google.com/view/hailunzhang/home). I’m deeply grateful to all three mentors for their guidance and support.
 
-I use stochastic models and game theory to study pricing, information disclosure, and fairness in resource allocation under uncertainty and competition. I enjoy finding simple mathematical principles that explain how complex models work.
+I study decision-making under uncertainty and competition using stochastic models and game theory. I am particularly interested in uncovering simple mathematical principles behind complex operational problems and translating them into practical decision rules.
 
 </div>
 
@@ -57,10 +57,10 @@ I use stochastic models and game theory to study pricing, information disclosure
 <h2 id="research-interests">Research interests</h2>
 
 <div class="interest-grid">
-  <div class="interest-card"><h3>Pricing &amp; Revenue Management</h3><p>Dynamic pricing, inventory pooling, and selling mechanisms under uncertain demand.</p></div>
-  <div class="interest-card"><h3>Stochastic Models</h3><p>Measure-valued processes, dynamic matching, and fairness in resource allocation.</p></div>
-  <div class="interest-card"><h3>Game Theory</h3><p>Information disclosure, price competition, and firms' responses to environmental regulation.</p></div>
-  <div class="interest-card"><h3>AI for OM</h3><p>Data-driven decision making in operations management, with a focus on pricing and scheduling.</p></div>
+  <div class="interest-card"><h3>Pricing &amp; Revenue Management</h3><p>Dynamic pricing, opaque selling, and inventory pooling.</p></div>
+  <div class="interest-card"><h3>Stochastic Models</h3><p>Queueing theory, dynamic matching, and proportional fairness in resource allocation.</p></div>
+  <div class="interest-card"><h3>Game Theory</h3><p>Dynamic games, inventory disclosure, and price competition.</p></div>
+  <div class="interest-card"><h3>AI for OM</h3><p>Data-driven decision making in operations management.</p></div>
 </div>
 </div>
 </div>
