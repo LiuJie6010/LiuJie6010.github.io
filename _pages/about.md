@@ -46,7 +46,6 @@ I study decision-making under uncertainty and competition using stochastic model
         <span class="timeline-date">2017 – 2021</span>
         <strong>B.S. in Mathematics and Applied Mathematics</strong>
         CUHK-Shenzhen
-        <span class="timeline-honor">First Class Degree</span>
         <span class="timeline-honor">First Class Academic Scholarship&nbsp;(top&nbsp;1%)</span>
       </li>
     </ol>
