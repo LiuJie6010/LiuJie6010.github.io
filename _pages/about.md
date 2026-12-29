@@ -10,9 +10,11 @@ redirect_from:
 
 <p class="academic-kicker">Stochastic Models · Game Theory · Revenue Management · Fairness · AI for OM</p>
 
-I am a Postdoctoral Fellow in the [Department of Industrial Engineering and Decision Analytics](https://ieda.ust.hk/) at the Hong Kong University of Science and Technology (HKUST), supervised by [Prof. Jiheng Zhang](https://ieda.ust.hk/eng/faculty-staff.php?catid=0&id=16&sid=15).
+I am a Postdoctoral Fellow in the [Department of Industrial Engineering and Decision Analytics](https://ieda.ust.hk/) at the Hong Kong University of Science and Technology (HKUST), where I work with [Prof. Jiheng Zhang](https://ieda.ust.hk/eng/faculty-staff.php?catid=0&id=16&sid=15).
 
-I received my Ph.D. in Data Science from the [School of Data Science](https://sds.cuhk.edu.cn/en) at The Chinese University of Hong Kong, Shenzhen (CUHK(SZ)). I was fortunate to be supervised by [Prof. Zizhuo Wang](https://mypage.cuhk.edu.cn/academics/wangzizhuo/) and [Prof. Hailun Zhang](https://sites.google.com/view/hailunzhang/home), and I am deeply grateful for their guidance and support.
+I received my Ph.D. in Data Science from the [School of Data Science](https://sds.cuhk.edu.cn/en) at The Chinese University of Hong Kong, Shenzhen (CUHK(SZ)), under the supervision of [Prof. Zizhuo Wang](https://mypage.cuhk.edu.cn/academics/wangzizhuo/) and [Prof. Hailun Zhang](https://sites.google.com/view/hailunzhang/home).
+
+I have been fortunate to learn from all three of my mentors, and I am deeply grateful for their guidance and support.
 
 I use stochastic models and game theory to study pricing, information disclosure, and fairness in resource allocation under uncertainty and competition. I enjoy finding simple mathematical principles that explain how complex models work.
 
