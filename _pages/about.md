@@ -91,4 +91,4 @@ With Jing Liang, Hailun Zhang, and Jiheng Zhang. Working Paper.
 
 With Hailun Zhang and Baozhuang Niu. *International Journal of Production Research*, 2025. [Published article](https://doi.org/10.1080/00207543.2025.2505952)
 
-<p class="section-link"><a href="/publications/">View all publications and preprints →</a></p>
+<p class="section-link"><a href="/research/">View all publications and preprints →</a></p>
